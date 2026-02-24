@@ -14,7 +14,7 @@ This repository contains a full implementation of Tetris, designed to run either
 * **Tetrominoes:** Full implementation of all seven classic shapes (I, O, T, J, L, S, Z).
 
 
-* **Controls:** * **Joystick:** Left/Right for movement, Up for $90^{\circ}$ clockwise rotation.
+* **Controls:** = **Joystick:** Left/Right for movement, Up for $90^{\circ}$ clockwise rotation.
 
 
 * **Soft Drop:** Holding Joystick Down doubles the current falling speed.
