@@ -2,7 +2,7 @@
 
 A high-performance, bare-metal implementation of the classic Tetris game developed for the **Landtiger NXP LPC1768 (ARM Cortex-M3)** development board.
 
-## 🎮 Overview
+## Overview
 
 This repository contains a full implementation of Tetris, designed to run either on the physical Landtiger board or within the Keil µVision emulator.
 
@@ -29,7 +29,7 @@ This repository contains a full implementation of Tetris, designed to run either
 
 ---
 
-## 🛠️ Technical Features
+## Technical Features
 
 ### Advanced Hardware Integration
 
@@ -69,7 +69,7 @@ This repository contains a full implementation of Tetris, designed to run either
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 * `src/`: Core game logic and state machine.
 * `drivers/`: LCD, ADC, Joystick, and Speaker drivers for LPC17xx.
@@ -77,7 +77,7 @@ This repository contains a full implementation of Tetris, designed to run either
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. **Environment:** Requires **Keil µVision** with the Landtiger board support package.
 2. **Compilation Target:** * Use `SW_Debug` for the emulator.
